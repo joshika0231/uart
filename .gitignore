@@ -8,3 +8,6 @@
 *.ip_user_files/
 *.runs/
 *.sim/
+
+dfx_runtime.txt
+*.wcfg
